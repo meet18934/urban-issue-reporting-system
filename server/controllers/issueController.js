@@ -18,8 +18,6 @@ export const createIssue = async (req, res) => {
     // const ward = req.body?.ward;
     // const location = req.body?.location;
 
-    // const image = req.file ? req.file.path : cloudinary://244662217633476:9SCRW9bBlMF8TK2n1tD0z1L4Fvg@dot43aoxw; // ✅ Cloudinary URL
-    // # CLOUDINARY_URL=cloudinary://<your_api_key>:<your_api_secret>@dot43aoxw
     // const image = req.file ? req.file.path : "";
     const issue = await Issue.create({
       title,
