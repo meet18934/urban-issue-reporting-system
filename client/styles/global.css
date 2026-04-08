@@ -1,0 +1,232 @@
+/* ===============================
+   Urban Issue Reporting System
+   Global Theme
+================================ */
+
+/* dark blur */
+/* :root{
+  --bg-start:#071426;
+  --bg-mid:#0b2a3a;
+  --bg-end:#06202b; */
+
+  /* :root{
+  --bg-start:#1e1b4b;
+  --bg-mid:#312e81;
+  --bg-end:#0f172a; */
+
+
+  :root{
+  --bg-start:#042f2e;
+  --bg-mid:#0f766e;
+  --bg-end:#022c43;
+/* 
+  :root{
+  --bg-start:#2e1065;
+  --bg-mid:#4c1d95;
+  --bg-end:#1e1b4b; */
+
+
+  --accent:#ffb703;
+  --accent-gradient: linear-gradient(90deg,#ffb703,#ff7a00);
+  
+
+  --text:#eef6ff;
+  --muted:rgba(255,255,255,0.75);
+
+  --card-surface: rgba(6,18,26,0.62);
+}
+
+/* ===============================
+   Body Layout
+================================ */
+
+html, body{
+  height:100vh;
+  margin:0;
+}
+
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(
+    180deg,
+    var(--bg-start) 0%,
+    var(--bg-mid) 45%,
+    var(--bg-end) 100%
+  );
+  /* background: linear-gradient(
+    135deg,
+    var(--bg-start),
+    var(--bg-mid),
+    var(--bg-end)
+  ); */
+  min-height:100vh;
+  color:var(--text);
+}
+
+/* ===============================
+   Navbar
+================================ */
+
+.navbar{
+  background:transparent !important;
+}
+
+.navbar-brand{
+  font-weight:600;
+  color:var(--text) !important;
+}
+
+.nav-link{
+  color:var(--muted) !important;
+}
+
+.nav-link.active{
+  color:var(--accent) !important;
+}
+
+/* ===============================
+   Glass Card (MAIN DESIGN)
+================================ */
+
+/* ===============================
+   Glass Card
+================================ */
+
+.card.glass{
+  background-color: var(--card-surface) !important;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.04);
+  box-shadow: 0 12px 34px rgba(0,0,0,0.6);
+  backdrop-filter: blur(6px);
+}
+
+.card.glass .card-body{
+  background: transparent !important;
+  color: var(--text);
+  padding: 1.5rem;
+}
+
+/* ===============================
+   Forms
+================================ */
+
+.form-control,
+.form-select,
+textarea.form-control{
+  background-color:rgba(255,255,255,0.04) !important;
+  border:1px solid rgba(255,255,255,0.08) !important;
+  color:var(--text) !important;
+}
+
+.form-control::placeholder{
+  font-size:0.9rem;
+  color:rgba(255,255,255,0.6) !important;
+}
+
+.form-control:focus{
+  box-shadow:0 0 0 0.15rem rgba(255,183,3,0.12);
+  border-color:var(--accent);
+}
+
+/* smaller input text */
+
+.form-control.form-control-lg{
+  font-size:0.95rem;
+}
+
+/* ===============================
+   Buttons
+================================ */
+
+.btn-accent{
+  background:var(--accent-gradient);
+  border:none;
+  color:#07121a;
+  font-weight:600;
+}
+
+/* ===============================
+   Utility
+================================ */
+
+.muted-text{
+  color:var(--muted);
+}
+
+.small-link{
+  color:var(--muted);
+  text-decoration:none;
+}
+
+.small-link:hover{
+  color:var(--text);
+  text-decoration:underline;
+}
+
+.helper-row{
+  color:var(--muted);
+  font-size:0.92rem;
+}
+
+.auth-page{
+  min-height:calc(100vh - 80px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+} 
+
+
+
+
+/* ===============================
+   Table
+================================ */
+
+.table {
+  background: transparent !important;
+  color: white;
+}
+
+.table th,
+.table td {
+  background: transparent !important;
+}
+
+
+
+.form-control,
+.form-select {
+  background-color: #0b2a3a;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: #0b2a3a;
+  color: white;
+}
+
+select option {
+  background-color: #0b2a3a;
+  color: white;
+}
+select option {
+  background: #0b2a3a;
+  color: white;
+}
+/* 
+.form-control,
+.form-select {
+  background: transparent !important;
+  background-color: #0b2a3a;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background: transparent !important;
+  background-color: #0b2a3a;
+  color: white;
+} */
