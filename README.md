@@ -20,11 +20,11 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 
-# 🚀 CleanQuest - MERN Stack Project
+# 🚀 Urban Reporting System - MERN Stack Project
 
 ## 📌 Project Description
 
-CleanQuest is a MERN stack web application designed to allow citizens to report issues and enable admin/staff to manage and resolve them efficiently.
+Urban Reporting System is a MERN stack web application designed to allow citizens to report issues and enable admin/staff to manage and resolve them efficiently.
 
 ---
 
@@ -59,6 +59,7 @@ CleanQuest is a MERN stack web application designed to allow citizens to report 
 
 * Dashboard
 * Manage users
+* Manage reports
 * Assign issues to staff
 
 ### 👷 Staff
@@ -80,7 +81,7 @@ CleanQuest/
 
 ### 1️⃣ Clone Repository
 
-git clone https://github.com/your-username/cleanquest.git
+git clone https://github.com/your-username/urban-reporting-system.git
 
 ### 2️⃣ Install Dependencies
 
