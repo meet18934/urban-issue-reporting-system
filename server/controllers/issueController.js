@@ -97,22 +97,22 @@ export const updateStatus = async (req, res) => {
 
 export const getCitizenStats = async (req, res) => {
   try {
-    const userEmail = req.user.email;
+    const userId = req.user.id;
 
-    const total = await Issue.countDocuments({ createdBy: userEmail });
+    const total = await Issue.countDocuments({ createdBy: userId });
 
     const pending = await Issue.countDocuments({
-      createdBy: userEmail,
+      createdBy: userId,
       status: "Pending",
     });
 
     const inProgress = await Issue.countDocuments({
-      createdBy: userEmail,
+      createdBy: userId,
       status: "In Progress",
     });
 
     const resolved = await Issue.countDocuments({
-      createdBy: userEmail,
+      createdBy: userId,
       status: "Resolved",
     });
 

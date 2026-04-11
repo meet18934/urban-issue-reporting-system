@@ -2,9 +2,6 @@
 import bcrypt from "bcryptjs";
 import User from "../models/User.js";
 
-// ➕ Add Staff (Admin)
-// import bcrypt from "bcryptjs";
-// import User from "../models/User.js";
 
 export const addStaff = async (req, res) => {
   try {

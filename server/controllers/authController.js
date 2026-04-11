@@ -55,10 +55,6 @@ export const loginUser = async (req, res) => {
       return res.status(400).json({ message: "Invalid credentials" });
     }
 
-    // res.status(200).json({
-    //   message: "Login successful",
-    //   user,
-    // });
 
     // Generate JWT
     const token = jwt.sign(
@@ -79,24 +75,3 @@ export const loginUser = async (req, res) => {
     res.status(500).json({ message: error.message });
   }
 };
-
-// export const addStaff = async (req, res) => {
-//   try {
-//     const { email, password } = req.body;
-
-//     const existing = await User.findOne({ email });
-//     if (existing) {
-//       return res.status(400).json({ message: "Staff already exists" });
-//     }
-
-//     const staff = await User.create({
-//       email,
-//       password,
-//       role: "staff",
-//     });
-
-//     res.status(201).json(staff);
-//   } catch (err) {
-//     res.status(500).json({ message: "Error creating staff" });
-//   }
-// };
